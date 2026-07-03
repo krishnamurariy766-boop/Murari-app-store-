@@ -1,0 +1,7 @@
+# This directory holds app files for download
+# Create symlinks or copy .apk files here
+# Example:
+# 1-murari-browser.apk
+# 2-murari-music.apk
+# 3-murari-video.apk
+# etc.
